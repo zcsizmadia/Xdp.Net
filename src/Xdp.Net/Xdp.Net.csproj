@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>$(DefaultTargetFrameworks)</TargetFrameworks>
+    <AssemblyName>Xdp.Net</AssemblyName>
+    <RootNamespace>Xdp.Net</RootNamespace>
+    <Description>Core AF_XDP interop layer for high-performance user-space networking on Linux.</Description>
+    <PackageTags>af-xdp;xdp;ebpf;networking;high-performance;linux</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+</Project>

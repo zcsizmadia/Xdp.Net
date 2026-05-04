@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>Xdp.Net.AspNetCore</AssemblyName>
+    <RootNamespace>Xdp.Net.AspNetCore</RootNamespace>
+    <Description>Kestrel transport that runs HTTP/1.1 and HTTP/2 over the Xdp.Net user-space TCP stack (AF_XDP).</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Xdp.Net.Core\Xdp.Net.Core.csproj" />
+    <ProjectReference Include="..\..\src\Xdp.Net.Tcp\Xdp.Net.Tcp.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/KestrelXdpSample/KestrelXdpSample.csproj" />
+    <Project Path="samples/TcpEchoSample/TcpEchoSample.csproj" />
+    <Project Path="samples/UdpEchoSample/UdpEchoSample.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Xdp.Net/Xdp.Net.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Xdp.Net.Tests/Xdp.Net.Tests.csproj" />
+  </Folder>
+</Solution>
